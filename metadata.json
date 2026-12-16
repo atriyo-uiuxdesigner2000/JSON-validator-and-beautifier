@@ -1,0 +1,6 @@
+{
+  "name": "PureJSON – JSON Formatter, Validator & Converter Studio",
+  "description": "Fast, calm, 100% client-side JSON formatter, RFC 8259 validator, 1-click auto-fixer, interactive tree viewer, and converter to CSV, YAML, and TypeScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
